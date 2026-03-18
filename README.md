@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Alejandro 👋
 
-<!--
-**AlexHaro25/AlexHaro25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Physicist turned Data Scientist** based in Saltillo, Mexico.
 
-Here are some ideas to get you started:
+I build end-to-end ML pipelines that solve real industrial problems — 
+from predictive maintenance in CNC manufacturing to NLP-powered business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Projects
+
+### 🔧 [CNC Machine Predictive Maintenance](https://github.com/AlexHaro25/CNC-Predictive-Maintenance)
+Failure detection pipeline for manufacturing equipment using Random Forest + Groq AI.
+- 82% recall on failure detection with 3.4% class imbalance
+- Physics-based feature engineering (thermal differential, mechanical power proxy)
+- Automated maintenance alerts in natural language for plant engineers
+
+### 🍽️ [Yelp Restaurant Review Sentiment Analyzer](https://github.com/AlexHaro25/Yelp-Sentimental-Analysis)
+NLP pipeline for customer review analysis deployed in production.
+- 88.5% accuracy using DistilBERT
+- Groq AI generates actionable business recommendations
+- 🔴 [Live Demo](https://huggingface.co/spaces/AlexHaro25/review-analyzer)
+
+### 📊 [Socioeconomic Data Analysis — ENIGH (INEGI)](https://github.com/AlexHaro25)
+ML model for socioeconomic classification using real Mexican household data.
+- Random Forest on 87,000 records from INEGI national survey
+- PCA for dimensionality reduction and category overlap analysis
+
+---
+
+## 🛠️ Tech Stack
+
+**ML & Data Science:** Python, scikit-learn, HuggingFace Transformers, XGBoost, TensorFlow  
+**NLP & GenAI:** DistilBERT, LLaMA 3, Groq API  
+**Data & BI:** SQL, pandas, Power BI, Excel  
+**Visualization:** matplotlib, seaborn, Streamlit  
+**Tools:** Git, GitHub, Jupyter, VS Code, Docker  
+
+---
+
+## 📫 Contact
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com/in/alejandro-de-haro)
+[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/AlexHaro25)
