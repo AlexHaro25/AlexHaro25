@@ -40,4 +40,3 @@ ML model for socioeconomic classification using real Mexican household data.
 
 ## 📫 Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com/in/alejandro-de-haro)
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/AlexHaro25)
